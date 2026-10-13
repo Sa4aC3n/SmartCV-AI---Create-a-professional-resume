@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Document Card Base -->
+    <path
+        android:pathData="M33,26 L65,26 C67.2,26 69,27.8 69,30 L69,40 L79,40 C81.2,40 83,41.8 83,44 L83,78 C83,80.2 81.2,82 79,82 L33,82 C30.8,82 29,80.2 29,78 L29,30 C29,27.8 30.8,26 33,26 Z"
+        android:fillColor="#1E293B" />
+    
+    <!-- Primary Resume Document Sheet -->
+    <path
+        android:pathData="M32,28 L64,28 C65.1,28 66,28.9 66,30 L66,76 C66,77.1 65.1,78 64,78 L32,78 C30.9,78 30,77.1 30,76 L30,30 C30,28.9 30.9,28 32,28 Z"
+        android:fillColor="#F8FAFC" />
+
+    <!-- Avatar circle & Header lines on Resume -->
+    <path
+        android:pathData="M36,36m-3,0a3,3 0 1,0 6,0a3,3 0 1,0 -6,0"
+        android:fillColor="#4F46E5" />
+    <path
+        android:pathData="M44,34 L60,34"
+        android:strokeColor="#334155"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M44,38 L54,38"
+        android:strokeColor="#94A3B8"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round" />
+
+    <!-- Document Content Lines -->
+    <path
+        android:pathData="M34,46 L62,46"
+        android:strokeColor="#0284C7"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M34,52 L58,52"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M34,57 L52,57"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M34,63 L60,63"
+        android:strokeColor="#10B981"
+        android:strokeWidth="2"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M34,69 L55,69"
+        android:strokeColor="#CBD5E1"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round" />
+
+    <!-- AI Sparkle / Magic Star on top-right -->
+    <path
+        android:pathData="M73,26 C73,29.5 75.5,32 79,32 C75.5,32 73,34.5 73,38 C73,34.5 70.5,32 67,32 C70.5,32 73,29.5 73,26 Z"
+        android:fillColor="#F59E0B" />
+    <path
+        android:pathData="M81,42 C81,43.5 82.2,44.5 83.5,44.5 C82.2,44.5 81,45.5 81,47 C81,45.5 80,44.5 78.5,44.5 C80,44.5 81,43.5 81,42 Z"
+        android:fillColor="#38BDF8" />
+
+    <!-- Verified Badge with Checkmark -->
+    <path
+        android:pathData="M66,66m-9,0a9,9 0 1,0 18,0a9,9 0 1,0 -18,0"
+        android:fillColor="#10B981" />
+    <path
+        android:pathData="M61.5,66 L64.5,69 L71,62.5"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>
+
